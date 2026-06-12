@@ -1,0 +1,6 @@
+[submodule "robotont_description"]
+	path = robotont_description
+	url = https://github.com/robotont/robotont_description
+[submodule "robotont_simple_simulator"]
+	path = robotont_simple_simulator
+	url = https://github.com/robotont/robotont_simple_simulator
